@@ -1,17 +1,3 @@
-#!/usr/bin/env python3
-# coding: utf-8
-"""
-IELTS Tutor — main.py (fixed)
-- 3-til menyu (uz/en/ru)
-- tasks.json dan Week/Day
-- Video darslar: kategoriyalar → list
-- Speaking submit (pending) -> audio saqlanadi va adminga yuboriladi
-- Writing auto-check (gpt-4o-mini) -> JSON natija: overall + TR/CC/LR/GRA + comments + corrected_text
-- Admin komandalar: /admin, /users, /broadcast, /settask, /post_channel, /progress, /penalty_reset
-- ✅ Qoʻshimcha: 📈 Band kalkulyator (Listening, Reading AC, Reading GT)
-- ✅ Tuzatildi: Statistikam va Sozlamalar menyulari ishlaydi
-"""
-
 import os
 import json
 import logging
@@ -807,4 +793,5 @@ if __name__ == "__main__":
         save_json(TASKS_FILE, tasks)
         logger.info("Created minimal tasks.json")
     logger.info("✅ IELTS Tutor Bot started")
+
     bot.infinity_polling()
