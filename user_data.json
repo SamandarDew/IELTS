@@ -1,0 +1,220 @@
+{
+  "6184152876": {
+    "tasks_done": 2,
+    "penalties": 1,
+    "wake_time": "06:30",
+    "sleep_time": "23:00",
+    "current_week": 1,
+    "current_day": 1,
+    "language": "uz",
+    "pending_writing": null,
+    "writing_submissions": [
+      {
+        "task_type": "task1",
+        "submitted_text": "qljqewdsadladsfa",
+        "result": {
+          "overall_band": 5.5,
+          "task_response_band": 5.5,
+          "coherence_band": 5.5,
+          "lexical_resource_band": 5.5,
+          "grammar_band": 5.5,
+          "comments": [
+            "OpenAI error — temporary fallback score."
+          ],
+          "corrected_text": "qljqewdsadladsfa",
+          "errors": []
+        },
+        "timestamp": "2025-10-24T18:37:02.528661"
+      },
+      {
+        "task_type": "task1",
+        "submitted_text": "Dear Sir / Madam,\n\nI am writing to you to express my interest in your job advertisement for a chef that I saw posted on the local village board. As I have currently moved to Brenton as a qualified chef, I would therefore like to apply for this position.\n\nI noticed from the job description that you require someone who can both cook in a creative and healthy way, and who can communicate with and manage staff in an effective manner. My previous job was as an assistant chef at Brew’s restaurant in London, where I was responsible for preparing all the dishes on the restaurant’s menu and coming up with inventive recipes to present to the head chef. I am also personally very interested in healthy living and this is always reflected in how I cook. I was also responsible at Brew’s for managing the cleaning and serving staff at the restaurant, in which capacity I found I was able to build good working relationships with all the staff in my responsibility.\n\nI noticed that this is a part-time job. My preferred days for working would be Monday, Wednesday and Friday afternoons and evenings. I would be available until late at night on those days and I would also be able to work two Saturdays of each month.\n\nI look forward to hearing from you soon. Please let me know if you require any further information.\n\nYours sincerely,\n\nMarisa Thompson",
+        "result": {
+          "overall_band": 5.5,
+          "task_response_band": 5.5,
+          "coherence_band": 5.5,
+          "lexical_resource_band": 5.5,
+          "grammar_band": 5.5,
+          "comments": [
+            "OpenAI error — temporary fallback score."
+          ],
+          "corrected_text": "Dear Sir / Madam,\n\nI am writing to you to express my interest in your job advertisement for a chef that I saw posted on the local village board. As I have currently moved to Brenton as a qualified chef, I would therefore like to apply for this position.\n\nI noticed from the job description that you require someone who can both cook in a creative and healthy way, and who can communicate with and manage staff in an effective manner. My previous job was as an assistant chef at Brew’s restaurant in London, where I was responsible for preparing all the dishes on the restaurant’s menu and coming up with inventive recipes to present to the head chef. I am also personally very interested in healthy living and this is always reflected in how I cook. I was also responsible at Brew’s for managing the cleaning and serving staff at the restaurant, in which capacity I found I was able to build good working relationships with all the staff in my responsibility.\n\nI noticed that this is a part-time job. My preferred days for working would be Monday, Wednesday and Friday afternoons and evenings. I would be available until late at night on those days and I would also be able to work two Saturdays of each month.\n\nI look forward to hearing from you soon. Please let me know if you require any further information.\n\nYours sincerely,\n\nMarisa Thompson",
+          "errors": []
+        },
+        "timestamp": "2025-10-24T18:38:20.022772"
+      },
+      {
+        "task_type": "task1",
+        "submitted_text": "dasd",
+        "result": {
+          "overall_band": 5.5,
+          "task_response_band": 5.5,
+          "coherence_band": 5.5,
+          "lexical_resource_band": 5.5,
+          "grammar_band": 5.5,
+          "comments": [
+            "OpenAI error — temporary fallback score."
+          ],
+          "corrected_text": "dasd",
+          "errors": []
+        },
+        "timestamp": "2025-10-24T18:46:43.002817"
+      },
+      {
+        "task_type": "task2",
+        "submitted_text": "⚙️ Sozlamalar",
+        "result": {
+          "overall_band": 5.5,
+          "task_response_band": 5.5,
+          "coherence_band": 5.5,
+          "lexical_resource_band": 5.5,
+          "grammar_band": 5.5,
+          "comments": [
+            "OpenAI error: fallback score used."
+          ],
+          "corrected_text": "⚙️ Sozlamalar",
+          "errors": []
+        },
+        "timestamp": "2025-10-24T19:00:47.302905"
+      },
+      {
+        "task_type": "task1",
+        "submitted_text": "j hhc my",
+        "result": {
+          "overall_band": 5.5,
+          "task_response_band": 5.5,
+          "coherence_band": 5.5,
+          "lexical_resource_band": 5.5,
+          "grammar_band": 5.5,
+          "comments": [
+            "OpenAI error."
+          ],
+          "corrected_text": "j hhc my",
+          "errors": []
+        },
+        "timestamp": "2025-10-24T19:27:22.485086"
+      },
+      {
+        "task_type": "task1",
+        "submitted_text": "sdfsd sdf",
+        "result": {
+          "overall_band": 5.5,
+          "task_response_band": 5.5,
+          "coherence_band": 5.5,
+          "lexical_resource_band": 5.5,
+          "grammar_band": 5.5,
+          "comments": [
+            "OpenAI error."
+          ],
+          "corrected_text": "sdfsd sdf",
+          "errors": []
+        },
+        "timestamp": "2025-10-24T19:45:25.471614"
+      },
+      {
+        "task_type": "task1",
+        "submitted_text": "Hello amanda",
+        "result": {
+          "overall_band": 5.5,
+          "task_response_band": 5.5,
+          "coherence_band": 5.5,
+          "lexical_resource_band": 5.5,
+          "grammar_band": 5.5,
+          "comments": [
+            "OpenAI error."
+          ],
+          "corrected_text": "Hello amanda",
+          "errors": []
+        },
+        "timestamp": "2025-10-24T20:13:41.194183"
+      }
+    ],
+    "submissions": [
+      {
+        "type": "photo",
+        "file_id": "AgACAgIAAxkBAAIB42j7x8Gks5gtnc-gv-XsryxBx5ldAAJu-zEb95jhSwcPWVXmpwABXgEAAwIAA3kAAzYE",
+        "timestamp": "2025-10-24T18:38:57.573841"
+      }
+    ],
+    "pending_voice": false,
+    "user_audios": [
+      {
+        "type": "voice",
+        "file_id": "AwACAgIAAxkBAAICD2j7y6qEctg_KrTiHOJnEz-7M16vAALEjQAC95jhSxbNJHkttvxlNgQ",
+        "local_path": "voices\\6184152876_wk2_d1_1761314139.ogg",
+        "timestamp": "2025-10-24T18:55:39.259211",
+        "week": 2,
+        "day": 1
+      },
+      {
+        "type": "voice",
+        "file_id": "AwACAgIAAxkBAAICWmj70zNyyH6YgCFQa2qnX4wdzw1KAAKJiQACa5rgS9cf7eKAMYglNgQ",
+        "local_path": "voices\\6184152876_wk1_d1_1761316067.ogg",
+        "timestamp": "2025-10-24T19:27:47.070439",
+        "week": 1,
+        "day": 1
+      },
+      {
+        "type": "voice",
+        "file_id": "AwACAgIAAxkBAAIC8Wj73kmnU96knTDKEiMg0miZ00QwAALkiQACa5rgS-Pkw83dJIyvNgQ",
+        "local_path": "voices\\6184152876_wk1_d1_1761318905.ogg",
+        "timestamp": "2025-10-24T20:15:05.707880",
+        "week": 1,
+        "day": 1
+      }
+    ],
+    "pending_calc": null,
+    "pending_setting": null
+  },
+  "5602122505": {
+    "username": "withlove_AY2526",
+    "tasks_done": 0,
+    "penalties": 1,
+    "wake_time": "06:30",
+    "sleep_time": "23:00",
+    "current_week": 1,
+    "current_day": 1
+  },
+  "1748318349": {
+    "username": "Мунаввархон",
+    "tasks_done": 0,
+    "penalties": 0,
+    "wake_time": "06:30",
+    "sleep_time": "23:00",
+    "current_week": 10,
+    "current_day": 4,
+    "language": "uz",
+    "pending_calc": null,
+    "pending_voice": false,
+    "user_audios": [
+      {
+        "type": "voice",
+        "file_id": "AwACAgIAAxkBAAIDCGj73qC7ensQnez0Wd7qq6FmnCRAAAIXgwAC907gS_67K6psqOfENgQ",
+        "local_path": "voices\\1748318349_wk1_d1_1761318992.ogg",
+        "timestamp": "2025-10-24T20:16:32.403704",
+        "week": 1,
+        "day": 1
+      }
+    ],
+    "pending_writing": null,
+    "writing_submissions": [
+      {
+        "task_type": "task1",
+        "submitted_text": "Олд",
+        "result": {
+          "overall_band": 5.5,
+          "task_response_band": 5.5,
+          "coherence_band": 5.5,
+          "lexical_resource_band": 5.5,
+          "grammar_band": 5.5,
+          "comments": [
+            "OpenAI error."
+          ],
+          "corrected_text": "Олд",
+          "errors": []
+        },
+        "timestamp": "2025-10-24T20:16:46.160211"
+      }
+    ]
+  }
+}

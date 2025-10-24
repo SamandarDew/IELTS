@@ -1,0 +1,582 @@
+{
+  "week_1": {
+    "day_1": {
+      "title": "Listening Day 1 — Family",
+      "text": "Listening fokus: family vocabulary, gist va detailni topish.",
+      "video": "https://www.youtube.com/watch?v=OGZmbIbbdwA",
+      "homework": "Cambridge sample Listening part 1 — 1–10 savollar",
+      "motivation": "Kichik qadam har kuni — katta o‘zgarish.",
+      "speaking_prompt": "Talk about your family. Describe one family member in detail."
+    },
+    "day_2": {
+      "title": "Reading Day 2 — Skimming & Scanning",
+      "text": "Skimming va scanning strategiyalari: vaqtni samarali boshqarish.",
+      "video": "https://www.youtube.com/watch?v=some_example_1",
+      "homework": "Practise skimming on a short passage (20 min).",
+      "motivation": "Speed + accuracy = high marks.",
+      "speaking_prompt": "Describe a book you read recently."
+    },
+    "day_3": {
+      "title": "Speaking Day 3 — Part 1 fluency",
+      "text": "Part 1 — qisqa savollarga aniq va natural javoblar.",
+      "video": "https://www.youtube.com/watch?v=some_example_2",
+      "homework": "Record 5 Q&A topics (2 min each).",
+      "motivation": "Ovoz chiqaring, xatolikdan qo‘rqmang.",
+      "speaking_prompt": "What are your hobbies and why do you enjoy them?"
+    },
+    "day_4": {
+      "title": "Writing Task 1 — Graph basics",
+      "text": "Task 1: grafikni to‘g‘ri tushunib summary yozish.",
+      "video": "https://www.youtube.com/watch?v=some_example_3",
+      "homework": "Write a 150-word summary for given graph.",
+      "motivation": "Structure + clarity = yaxshi band.",
+      "speaking_prompt": null
+    },
+    "day_5": {
+      "title": "Writing Task 2 — Opinion essay",
+      "text": "Task 2: opinion essay tuzilishi va reja yozish.",
+      "video": "https://www.youtube.com/watch?v=some_example_4",
+      "homework": "Plan and write a 250-word opinion essay.",
+      "motivation": "Reja bo‘lsa, yozish yengil.",
+      "speaking_prompt": null
+    },
+    "day_6": {
+      "title": "Mixed Practice",
+      "text": "Mini test: Listening + Reading qismlari.",
+      "video": "https://www.youtube.com/watch?v=some_example_5",
+      "homework": "Complete mini test and check mistakes.",
+      "motivation": "Test — real progress o‘lchagichi.",
+      "speaking_prompt": null
+    },
+    "day_7": {
+      "title": "Mini Mock Test",
+      "text": "Hafta yakuni: 1 soatlik mini mock test.",
+      "video": null,
+      "homework": "Full mini mock test.",
+      "motivation": "Test orqali kuchli va zaif tomonlarni ko‘rasiz.",
+      "speaking_prompt": null
+    }
+  },
+  "week_2": {
+    "day_1": {
+      "title": "Listening Day 1 — Education",
+      "text": "Listening: gist va detailni farqlash.",
+      "video": "https://www.youtube.com/watch?v=some_example_6",
+      "homework": "Cambridge listening practice (part 2).",
+      "motivation": "Ertangi natija bugungi amaldan boshlanadi.",
+      "speaking_prompt": "Describe your school and a teacher you like."
+    },
+    "day_2": {
+      "title": "Reading Day 2 — True/False/Not Given",
+      "text": "TFNG strategiyalari va tez yechimlar.",
+      "video": "https://www.youtube.com/watch?v=some_example_7",
+      "homework": "Do 2 TFNG exercises.",
+      "motivation": "Aniq dalil qidirish muhim.",
+      "speaking_prompt": "Which subject did you like most at school?"
+    },
+    "day_3": {
+      "title": "Speaking Day 3 — Part 2 long turn",
+      "text": "Cue-card practice: 1 minut gapirish usullari.",
+      "video": "https://www.youtube.com/watch?v=some_example_8",
+      "homework": "Record a 1-minute long turn on given topic.",
+      "motivation": "Qisqa vaqt ichida fikrlarni tartiblang.",
+      "speaking_prompt": "Describe a memorable trip."
+    },
+    "day_4": {
+      "title": "Writing Task 1 — Process diagram",
+      "text": "Process diagramni bosqichma-bosqich tavsiflash.",
+      "video": "https://www.youtube.com/watch?v=some_example_9",
+      "homework": "Describe a process diagram in 150 words.",
+      "motivation": "Bosqichlarni aniq ajrating.",
+      "speaking_prompt": null
+    },
+    "day_5": {
+      "title": "Writing Task 2 — Advantages/Disadvantages",
+      "text": "Advantages vs disadvantages essays: strukturani mashq qilamiz.",
+      "video": "https://www.youtube.com/watch?v=some_example_10",
+      "homework": "Write 250-word advantages/disadvantages essay.",
+      "motivation": "Har fikrni misol bilan qo‘llab-quvvatlang.",
+      "speaking_prompt": null
+    },
+    "day_6": {
+      "title": "Mixed Practice",
+      "text": "Reading + Speaking kombinatsiyasi.",
+      "video": "https://www.youtube.com/watch?v=some_example_11",
+      "homework": "Complete exercises and self-check.",
+      "motivation": "Takrorlash — eslab qolishni kuchaytiradi.",
+      "speaking_prompt": "Describe a hobby you started recently."
+    },
+    "day_7": {
+      "title": "Mini Mock Test",
+      "text": "Hafta yakuni: test va feedback.",
+      "video": null,
+      "homework": "Full mini mock test.",
+      "motivation": "Natijani tahlil qiling.",
+      "speaking_prompt": null
+    }
+  },
+  "week_3": {
+    "day_1": {
+      "title": "Listening Day 1 — Travel",
+      "text": "Map / plan questions va note-taking.",
+      "video": "https://www.youtube.com/watch?v=some_example_12",
+      "homework": "Practice map questions.",
+      "motivation": "Detallarni eslab qolish ko‘nikmasi.",
+      "speaking_prompt": "Describe a city you want to visit."
+    },
+    "day_2": {
+      "title": "Reading Day 2 — Matching headings",
+      "text": "Paragraph main idea va headings.",
+      "video": "https://www.youtube.com/watch?v=some_example_13",
+      "homework": "Do matching headings exercise.",
+      "motivation": "Asosiy g‘oyani tez topish.",
+      "speaking_prompt": null
+    },
+    "day_3": {
+      "title": "Speaking Day 3 — Part 3 discussion",
+      "text": "Opinion development va supporting examples.",
+      "video": "https://www.youtube.com/watch?v=some_example_14",
+      "homework": "Record answers to 3 discussion questions.",
+      "motivation": "Har javobga sabab va misol qo‘shing.",
+      "speaking_prompt": "Do you think travel changes people? Explain."
+    },
+    "day_4": {
+      "title": "Writing Task 1 — Table comparison",
+      "text": "Table dan muhim statistikalarni chiqarish.",
+      "video": "https://www.youtube.com/watch?v=some_example_15",
+      "homework": "Write summary for table data.",
+      "motivation": "Raqamlarni soddalashtiring.",
+      "speaking_prompt": null
+    },
+    "day_5": {
+      "title": "Writing Task 2 — Discuss both views",
+      "text": "Discuss both views essay structure.",
+      "video": "https://www.youtube.com/watch?v=some_example_16",
+      "homework": "Write a discuss-both-views essay.",
+      "motivation": "Har tomon uchun 2-3 misol keltiring.",
+      "speaking_prompt": null
+    },
+    "day_6": {
+      "title": "Mixed Practice",
+      "text": "Timed sections: listening + reading.",
+      "video": "https://www.youtube.com/watch?v=some_example_17",
+      "homework": "Timed practice 30 minutes.",
+      "motivation": "Vaqtni boshqarishni o‘rganing.",
+      "speaking_prompt": "Describe a skill you'd like to learn."
+    },
+    "day_7": {
+      "title": "Mini Mock Test",
+      "text": "Hafta yakuni: full practice va review.",
+      "video": null,
+      "homework": "Full mock test + report.",
+      "motivation": "Har testdan so‘ng o‘z xatolaringizni yozing.",
+      "speaking_prompt": null
+    }
+  },
+  "week_4": {
+    "day_1": {
+      "title": "Listening Day 1 — Work & Careers",
+      "text": "Multiple choice listening strategies.",
+      "video": "https://www.youtube.com/watch?v=some_example_18",
+      "homework": "Practice MC listening tasks.",
+      "motivation": "E'tibor + fokus bilan tinglang.",
+      "speaking_prompt": "Describe your dream job."
+    },
+    "day_2": {
+      "title": "Reading Day 2 — Inference questions",
+      "text": "Inference va implied meaning mashqlari.",
+      "video": "https://www.youtube.com/watch?v=some_example_19",
+      "homework": "Inference exercises.",
+      "motivation": "Matn ostidagi ma'noni toping.",
+      "speaking_prompt": null
+    },
+    "day_3": {
+      "title": "Speaking Day 3 — Pronunciation",
+      "text": "Intonation va linking words practice.",
+      "video": "https://www.youtube.com/watch?v=some_example_20",
+      "homework": "Pronunciation drills.",
+      "motivation": "Talaffuz — tushunarli gapirish kaliti.",
+      "speaking_prompt": "Talk about a workplace you'd like to work in."
+    },
+    "day_4": {
+      "title": "Writing Task 1 — Process & stages",
+      "text": "Process description structures.",
+      "video": "https://www.youtube.com/watch?v=some_example_21",
+      "homework": "Describe a process in 150 words.",
+      "motivation": "Bosqichlarni aniq ajrating.",
+      "speaking_prompt": null
+    },
+    "day_5": {
+      "title": "Writing Task 2 — Problem & solution",
+      "text": "Problem-solution essays: step-by-step.",
+      "video": "https://www.youtube.com/watch?v=some_example_22",
+      "homework": "Write problem-solution essay.",
+      "motivation": "Muammoni aniqlab, amaliy yechim bering.",
+      "speaking_prompt": null
+    },
+    "day_6": {
+      "title": "Mixed Practice",
+      "text": "Listening + Writing mashqlari.",
+      "video": "https://www.youtube.com/watch?v=some_example_23",
+      "homework": "Combined practice.",
+      "motivation": "Ko‘p takrorlash — yaxshi natija.",
+      "speaking_prompt": "Describe a problem you solved."
+    },
+    "day_7": {
+      "title": "Mini Mock Test",
+      "text": "Hafta yakuni: full mock.",
+      "video": null,
+      "homework": "Full mock test.",
+      "motivation": "Zaif tomonlaringizni aniqlang.",
+      "speaking_prompt": null
+    }
+  },
+  "week_5": {
+    "day_1": {
+      "title": "Listening Day 1 — Health",
+      "text": "Listening for detail va gist.",
+      "video": "https://www.youtube.com/watch?v=some_example_24",
+      "homework": "Health listening practice.",
+      "motivation": "Har kuni 20 min listen.",
+      "speaking_prompt": "Describe a healthy habit you follow."
+    },
+    "day_2": {
+      "title": "Reading Day 2 — Vocabulary in context",
+      "text": "Context clues bilan yangi so‘zlarni o‘rganish.",
+      "video": "https://www.youtube.com/watch?v=some_example_25",
+      "homework": "Make sentences with 10 new words.",
+      "motivation": "So‘z boyligini muntazam kengaytiring.",
+      "speaking_prompt": null
+    },
+    "day_3": {
+      "title": "Speaking Day 3 — Cue-card practice",
+      "text": "Cue-card structure va 1 daqiqalik gap.",
+      "video": "https://www.youtube.com/watch?v=some_example_26",
+      "homework": "Record cue-card topic for 1 minute.",
+      "motivation": "Tuzilgan reja bilan gaplashish oson.",
+      "speaking_prompt": "Describe a healthy meal you like."
+    },
+    "day_4": {
+      "title": "Writing Task 1 — Graph comparison",
+      "text": "Graph comparison usullari.",
+      "video": "https://www.youtube.com/watch?v=some_example_27",
+      "homework": "Write comparison for two graphs.",
+      "motivation": "Raqamlarni aniq ifoda eting.",
+      "speaking_prompt": null
+    },
+    "day_5": {
+      "title": "Writing Task 2 — Solutions & opinions",
+      "text": "Opinions bilan yechimlarni birlashtirish.",
+      "video": "https://www.youtube.com/watch?v=some_example_28",
+      "homework": "Write essay with clear opinion.",
+      "motivation": "Har paragrafni to‘liq rivojlantiring.",
+      "speaking_prompt": null
+    },
+    "day_6": {
+      "title": "Mixed Practice",
+      "text": "Mini test va ota-analiz.",
+      "video": "https://www.youtube.com/watch?v=some_example_29",
+      "homework": "Take mini test and correct mistakes.",
+      "motivation": "Natijalarni yozib boring.",
+      "speaking_prompt": "Talk about how to stay healthy."
+    },
+    "day_7": {
+      "title": "Mini Mock Test",
+      "text": "Hafta yakuni — mock test.",
+      "video": null,
+      "homework": "Full mock test.",
+      "motivation": "Natijani tahlil qiling va rejani tuzing.",
+      "speaking_prompt": null
+    }
+  },
+  "week_6": {
+    "day_1": {
+      "title": "Listening Day 1 — Technology",
+      "text": "Listening for opinions and attitudes.",
+      "video": "https://www.youtube.com/watch?v=some_example_30",
+      "homework": "Technology listening practice.",
+      "motivation": "Har kuni eshitish qobiliyatingizni oshiring.",
+      "speaking_prompt": "Describe a useful technology you use."
+    },
+    "day_2": {
+      "title": "Reading Day 2 — Matching features",
+      "text": "Matching features exercises.",
+      "video": "https://www.youtube.com/watch?v=some_example_31",
+      "homework": "Complete matching features tasks.",
+      "motivation": "Birinchi o‘rinda tushunish bor.",
+      "speaking_prompt": null
+    },
+    "day_3": {
+      "title": "Speaking Day 3 — Fluency",
+      "text": "Fluency development and linking words.",
+      "video": "https://www.youtube.com/watch?v=some_example_32",
+      "homework": "Record 3-4 minute monologue.",
+      "motivation": "Gap boshi - oddiy, keyin murakkab.",
+      "speaking_prompt": "Do you prefer reading books or watching videos?"
+    },
+    "day_4": {
+      "title": "Writing Task 1 — Process + stages",
+      "text": "Process description practice.",
+      "video": "https://www.youtube.com/watch?v=some_example_33",
+      "homework": "Describe a manufacturing process.",
+      "motivation": "Bosqichlarni ketma-ket yozing.",
+      "speaking_prompt": null
+    },
+    "day_5": {
+      "title": "Writing Task 2 — Two-part questions",
+      "text": "Two-part questions strukturasi.",
+      "video": "https://www.youtube.com/watch?v=some_example_34",
+      "homework": "Write a two-part answer essay.",
+      "motivation": "Har qismga alohida vaqt ajrating.",
+      "speaking_prompt": null
+    },
+    "day_6": {
+      "title": "Mixed Practice",
+      "text": "Combined practice: listening + speaking.",
+      "video": "https://www.youtube.com/watch?v=some_example_35",
+      "homework": "Practice both sections.",
+      "motivation": "Ko‘p mashq qiling — ish osonlashadi.",
+      "speaking_prompt": "Describe a gadget that changed your life."
+    },
+    "day_7": {
+      "title": "Mini Mock Test",
+      "text": "Full mock + feedback.",
+      "video": null,
+      "homework": "Full mock test.",
+      "motivation": "Zaif tomonlaringizga e'tibor bering.",
+      "speaking_prompt": null
+    }
+  },
+  "week_7": {
+    "day_1": {
+      "title": "Listening Day 1 — Environment",
+      "text": "Note-taking for environment topics.",
+      "video": "https://www.youtube.com/watch?v=some_example_36",
+      "homework": "Practice environment listening.",
+      "motivation": "Kichik narsalar katta farq qiladi.",
+      "speaking_prompt": "Describe an environmental problem in your area."
+    },
+    "day_2": {
+      "title": "Reading Day 2 — Long passages",
+      "text": "Long passage strategies and timing.",
+      "video": "https://www.youtube.com/watch?v=some_example_37",
+      "homework": "Read a long passage and summarize.",
+      "motivation": "Vaqtni boshqarish ustida ishlang.",
+      "speaking_prompt": null
+    },
+    "day_3": {
+      "title": "Speaking Day 3 — Discussion",
+      "text": "Advanced discussion answers and linking.",
+      "video": "https://www.youtube.com/watch?v=some_example_38",
+      "homework": "Answer 4 discussion questions.",
+      "motivation": "Har gapni dalil bilan qo‘llang.",
+      "speaking_prompt": "Do people today care enough about the environment?"
+    },
+    "day_4": {
+      "title": "Writing Task 1 — Complex charts",
+      "text": "Complex charts analysis.",
+      "video": "https://www.youtube.com/watch?v=some_example_39",
+      "homework": "Describe complex chart in 150 words.",
+      "motivation": "Soddalashtirishni mashq qiling.",
+      "speaking_prompt": null
+    },
+    "day_5": {
+      "title": "Writing Task 2 — Cause & effect",
+      "text": "Cause and effect essay structure.",
+      "video": "https://www.youtube.com/watch?v=some_example_40",
+      "homework": "Write cause & effect essay.",
+      "motivation": "Sabablarni mantiqan keltiring.",
+      "speaking_prompt": null
+    },
+    "day_6": {
+      "title": "Mixed Practice",
+      "text": "All skills combined practice.",
+      "video": "https://www.youtube.com/watch?v=some_example_41",
+      "homework": "Complete mixed exercises.",
+      "motivation": "Ko‘p jihatlarni bir vaqtda mashq qiling.",
+      "speaking_prompt": "Describe a time you helped someone."
+    },
+    "day_7": {
+      "title": "Mini Mock Test",
+      "text": "Full mock test and review.",
+      "video": null,
+      "homework": "Mock test.",
+      "motivation": "Sabr bilan ishlang.",
+      "speaking_prompt": null
+    }
+  },
+  "week_8": {
+    "day_1": {
+      "title": "Listening Day 1 — Society",
+      "text": "Listening for opinions and attitudes.",
+      "video": "https://www.youtube.com/watch?v=some_example_42",
+      "homework": "Society listening tasks.",
+      "motivation": "Noto‘g‘ri javoblarni tahlil qiling.",
+      "speaking_prompt": "Describe a social issue in your country."
+    },
+    "day_2": {
+      "title": "Reading Day 2 — Vocabulary practice",
+      "text": "Vocabulary in context and collocations.",
+      "video": "https://www.youtube.com/watch?v=some_example_43",
+      "homework": "Use new words in sentences.",
+      "motivation": "So‘zlarni kontekstda o‘rganing.",
+      "speaking_prompt": null
+    },
+    "day_3": {
+      "title": "Speaking Day 3 — Coherence",
+      "text": "Coherence & cohesion practice.",
+      "video": "https://www.youtube.com/watch?v=some_example_44",
+      "homework": "Record a 3-minute coherent speech.",
+      "motivation": "Bog‘lovchi so‘zlar sizni ko‘taradi.",
+      "speaking_prompt": "Talk about a cultural tradition you like."
+    },
+    "day_4": {
+      "title": "Writing Task 1 — Mixed data",
+      "text": "Mixed chart types practice.",
+      "video": "https://www.youtube.com/watch?v=some_example_45",
+      "homework": "Describe mixed data in 150 words.",
+      "motivation": "Raqamlarni tartiblang.",
+      "speaking_prompt": null
+    },
+    "day_5": {
+      "title": "Writing Task 2 — Contemporary issues",
+      "text": "Discuss contemporary issues and opinions.",
+      "video": "https://www.youtube.com/watch?v=some_example_46",
+      "homework": "Write essay on a contemporary issue.",
+      "motivation": "Mantiqiy dalillar keltiring.",
+      "speaking_prompt": null
+    },
+    "day_6": {
+      "title": "Mixed Practice",
+      "text": "Speaking + Writing combo.",
+      "video": "https://www.youtube.com/watch?v=some_example_47",
+      "homework": "Complete combo exercises.",
+      "motivation": "Har bo‘limdan 1-2 xato yozing.",
+      "speaking_prompt": "Describe a memorable public event."
+    },
+    "day_7": {
+      "title": "Mini Mock Test",
+      "text": "Full practice & review.",
+      "video": null,
+      "homework": "Full mock test.",
+      "motivation": "Stressni boshqarishni o‘rganing.",
+      "speaking_prompt": null
+    }
+  },
+  "week_9": {
+    "day_1": {
+      "title": "Listening Day 1 — Media",
+      "text": "Listening for gist and detail in media topics.",
+      "video": "https://www.youtube.com/watch?v=some_example_48",
+      "homework": "Media listening practice.",
+      "motivation": "Har imkoniyatda tinglang.",
+      "speaking_prompt": "Describe a news story that interested you recently."
+    },
+    "day_2": {
+      "title": "Reading Day 2 — Speed reading",
+      "text": "Speed reading drills and techniques.",
+      "video": "https://www.youtube.com/watch?v=some_example_49",
+      "homework": "Timed reading practice.",
+      "motivation": "Vaqtni sinab ko‘ring.",
+      "speaking_prompt": null
+    },
+    "day_3": {
+      "title": "Speaking Day 3 — Advanced linking",
+      "text": "Advanced linking & discourse markers.",
+      "video": "https://www.youtube.com/watch?v=some_example_50",
+      "homework": "Practice advanced linking words.",
+      "motivation": "Bog‘lovchi iboralarni yodlang.",
+      "speaking_prompt": "Do people trust media today? Explain."
+    },
+    "day_4": {
+      "title": "Writing Task 1 — Complex comparison",
+      "text": "Comparison of multiple datasets.",
+      "video": "https://www.youtube.com/watch?v=some_example_51",
+      "homework": "Describe complex comparison charts.",
+      "motivation": "Aniq ifodalaning.",
+      "speaking_prompt": null
+    },
+    "day_5": {
+      "title": "Writing Task 2 — Argument essay",
+      "text": "Argument essays: position and support.",
+      "video": "https://www.youtube.com/watch?v=some_example_52",
+      "homework": "Write an argument essay.",
+      "motivation": "Kuchli va aniq pozitsiya tuting.",
+      "speaking_prompt": null
+    },
+    "day_6": {
+      "title": "Mixed Practice",
+      "text": "Full skills timed practice.",
+      "video": "https://www.youtube.com/watch?v=some_example_53",
+      "homework": "Full timed practice.",
+      "motivation": "Real sharoitni o‘zingiz uchun yarating.",
+      "speaking_prompt": "Describe changes in your hometown."
+    },
+    "day_7": {
+      "title": "Mini Mock Test",
+      "text": "Final mock before week end.",
+      "video": null,
+      "homework": "Full mock test.",
+      "motivation": "Ishni tahlil qiling.",
+      "speaking_prompt": null
+    }
+  },
+  "week_10": {
+    "day_1": {
+      "title": "Revision Listening",
+      "text": "All-topic listening review.",
+      "video": "https://www.youtube.com/watch?v=some_example_54",
+      "homework": "Listen to mixed tests.",
+      "motivation": "Qayta ko‘rish — bilimni mustahkamlaydi.",
+      "speaking_prompt": "Summarize what you've learned in this course."
+    },
+    "day_2": {
+      "title": "Revision Reading",
+      "text": "Key reading strategies review.",
+      "video": "https://www.youtube.com/watch?v=some_example_55",
+      "homework": "Practice selected readings.",
+      "motivation": "Zaif tomonlarga e'tibor bering.",
+      "speaking_prompt": null
+    },
+    "day_3": {
+      "title": "Full Speaking Simulation",
+      "text": "Full speaking test simulation (4-6 minutes).",
+      "video": "https://www.youtube.com/watch?v=some_example_56",
+      "homework": "Record full speaking test.",
+      "motivation": "Simulyatsiya — real testga tayyorlaydi.",
+      "speaking_prompt": "Do a full speaking test (record 4-6 minutes)."
+    },
+    "day_4": {
+      "title": "Timed Writing",
+      "text": "Timed practice: Task1 + Task2.",
+      "video": "https://www.youtube.com/watch?v=some_example_57",
+      "homework": "Complete both tasks under time.",
+      "motivation": "Vaqtni boshqarish — kalit.",
+      "speaking_prompt": null
+    },
+    "day_5": {
+      "title": "Final Practice",
+      "text": "Selected difficult tasks practice.",
+      "video": "https://www.youtube.com/watch?v=some_example_58",
+      "homework": "Practice chosen tasks.",
+      "motivation": "Natijaga erishish uchun oxirgi turtki.",
+      "speaking_prompt": null
+    },
+    "day_6": {
+      "title": "Self-check Day",
+      "text": "Correct your mistakes and revise.",
+      "video": "https://www.youtube.com/watch?v=some_example_59",
+      "homework": "Self-correction of weak points.",
+      "motivation": "Xatoni ko‘rish va tuzatish — asosiy ish.",
+      "speaking_prompt": "Reflect on your strengths and weaknesses."
+    },
+    "day_7": {
+      "title": "Final Mock & Celebration",
+      "text": "Full final mock test and certificate.",
+      "video": null,
+      "homework": "Full mock + share results.",
+      "motivation": "Siz 10 hafta davomida mehnat qildingiz — tabriklayman!",
+      "speaking_prompt": null
+    }
+  }
+}
